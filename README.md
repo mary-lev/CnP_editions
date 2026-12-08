@@ -42,7 +42,7 @@ after the modern lines that carry such a difference have been read on their scan
 | `tokens/` | 1866 221,455, 1867 218,179, 1870 218,020, 1877 217,952, 1926 222,124 | one token table per open edition |
 | `token_changes.tsv` | 10 | every token id change between versions |
 | `links.tsv` | 72,083 | the alignment: the differences in the ten pairs of the open editions |
-| `variants.tsv` | 13,790 | every place where an edition differs from 1877, all ten readings in one row |
+| `variants.tsv` | 13,790 | every place where a lifetime edition or 1926 differs from 1877, and every word place where a modern edition does, all ten readings in one row |
 | `classes.tsv` | 22,175 | the type of each change per step |
 | `profiles.json` |  | the comparison rules and the run records |
 | `conversion_rules.tsv` | 88 | the old/modern spelling and punctuation rules, with their basis |
@@ -115,7 +115,7 @@ The TEIs name 3 page images that do not exist (pages with no text lines): `1866/
 | `b_after` | For a delete: the token of b after which the a span stood. |
 | `b_before` | For a delete: the token of b before which the a span stood. |
 
-**`variants.tsv`** — One row per place where any edition differs from 1877 under its comparison profile, with every edition's reading. Which editions agree is visible in the row; the table records agreement, never a source.
+**`variants.tsv`** — One row per place where any edition differs from 1877 under its comparison profile, with every edition's reading. Which editions agree is visible in the row; the table records agreement, never a source. Release 1.0 does not compare the modern editions' punctuation: a punctuation place where only a modern edition differs is not listed, and their punctuation cells are `not compared`.
 
 | column | meaning |
 |---|---|

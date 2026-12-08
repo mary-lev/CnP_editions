@@ -794,7 +794,7 @@
    "format": "tsv",
    "mediatype": "text/tab-separated-values",
    "encoding": "utf-8",
-   "description": "One row per place where any edition differs from 1877 under its comparison profile, with every edition's reading. Which editions agree is visible in the row; the table records agreement, never a source.",
+   "description": "One row per place where any edition differs from 1877 under its comparison profile, with every edition's reading. Which editions agree is visible in the row; the table records agreement, never a source. Release 1.0 does not compare the modern editions' punctuation: a punctuation place where only a modern edition differs is not listed, and their punctuation cells are `not compared`.",
    "dialect": {
     "delimiter": "\t",
     "quoteChar": ""

@@ -99,8 +99,9 @@ Steps 1877 → a later edition:
 | `modern variant: <edition>` | one later edition alone has the reading: its misprint or its own reading | LP1970 «прикоснуля», «Иванована» |
 | `editorial normalisation: <editions>` | two or more later editions share a reading that no spelling rule prescribes | «мачихи» → «мачехи», «раздумьи» → «раздумье» |
 | `editorial conjecture` | a reading with no witness behind it, judged by the editor | |
+| `1926 (modern editions not compared)` | release 1.0 only, step 1877 → 1926 on a punctuation place: 1926 differs from 1877 and no lifetime edition has its reading; whether the modern editions agree is not stated, because their punctuation is not published before 1.1 | |
 
-A reading not found in any lifetime edition and not produced by a conversion rule is one of the last four values above.
+A reading not found in any lifetime edition and not produced by a conversion rule is one of the last five values above.
 
 ## 7. Certainty
 
@@ -112,6 +113,7 @@ A misprint is only what the scan reading marked with `<sic>`. Guesses that a for
 
 - Marking (whether an earlier form carries linguistic evidence: character speech such as Amalia Ivanovna's «пришоль», «Карль», or a period form such as «пройдти», «серіозно»). There is no checked list of marked forms yet. Such forms are `spelling`.
 - `editorial conjecture`: the value exists, but no reading carries it yet. The candidate readings are `editorial normalisation` or `modern variant` until they are classified.
+- The modern editions' punctuation: on punctuation places their readings are `not compared`, the steps 1877 → modern edition are not classed, and the step 1877 → 1926 says nothing about them (origin `1926 (modern editions not compared)` where it would name them). It comes in 1.1, once the modern lines with a difference are read on the scans.
 - Subtypes of punctuation (semicolon → colon, a comma before a subordinate clause, …).
 - Who decided a class, and the evidence it rests on (scan read, listed in an earlier list, collation only): the individual reading records are not published. See [reading method](reading_method.md).
 
