@@ -1,0 +1,89 @@
+rule	basis	reference	does	edition	tokens	example
+yat	official	1918 reform	ѣ → е	1866	17414	мнѣ → мне
+yat	official	1918 reform	ѣ → е	1867	17182	мнѣ → мне
+yat	official	1918 reform	ѣ → е	1870	17170	мнѣ → мне
+yat	official	1918 reform	ѣ → е	1877	17140	мнѣ → мне
+i	official	1918 reform	і, ї → и	1866	4643	Порфирій → Порфирий
+i	official	1918 reform	і, ї → и	1867	4597	Порфирій → Порфирий
+i	official	1918 reform	і, ї → и	1870	4580	Порфирій → Порфирий
+i	official	1918 reform	і, ї → и	1877	4591	Порфирій → Порфирий
+fita	official	1918 reform	ѳ → ф	1866	127	Марѳа → Марфа
+fita	official	1918 reform	ѳ → ф	1867	128	Марѳа → Марфа
+fita	official	1918 reform	ѳ → ф	1870	128	Марѳа → Марфа
+fita	official	1918 reform	ѳ → ф	1877	126	Марѳа → Марфа
+izhitsa	official	1918 reform	ѵ → и	1866	0	
+izhitsa	official	1918 reform	ѵ → и	1867	0	
+izhitsa	official	1918 reform	ѵ → и	1870	0	
+izhitsa	official	1918 reform	ѵ → и	1877	0	
+hard-sign	official	1918 reform	ъ dropped, except before е ё ю я	1866	48092	въ → в
+hard-sign	official	1918 reform	ъ dropped, except before е ё ю я	1867	47502	въ → в
+hard-sign	official	1918 reform	ъ dropped, except before е ё ю я	1870	47476	въ → в
+hard-sign	official	1918 reform	ъ dropped, except before е ё ю я	1877	47889	въ → в
+eya	official	1918 reform	«ея», «нея» → «ее», «нее»	1866	375	ея → ее
+eya	official	1918 reform	«ея», «нея» → «ее», «нее»	1867	362	ея → ее
+eya	official	1918 reform	«ея», «нея» → «ее», «нее»	1870	357	ея → ее
+eya	official	1918 reform	«ея», «нея» → «ее», «нее»	1877	361	ея → ее
+one-oni	official	1918 reform	«онѣ», «однѣ»… → «они», «одни»…	1866	52	онѣ → они
+one-oni	official	1918 reform	«онѣ», «однѣ»… → «они», «одни»…	1867	50	онѣ → они
+one-oni	official	1918 reform	«онѣ», «однѣ»… → «они», «одни»…	1870	49	онѣ → они
+one-oni	official	1918 reform	«онѣ», «однѣ»… → «они», «одни»…	1877	53	онѣ → они
+ending-ago	official	1918 reform	«-аго» → «-ого», or «-его» after ж ш ч щ ц when unstressed; «-яго» → «-его»	1866	1081	перваго → первого
+ending-ago	official	1918 reform	«-аго» → «-ого», or «-его» after ж ш ч щ ц when unstressed; «-яго» → «-его»	1867	1072	перваго → первого
+ending-ago	official	1918 reform	«-аго» → «-ого», or «-его» after ж ш ч щ ц when unstressed; «-яго» → «-его»	1870	1071	перваго → первого
+ending-ago	official	1918 reform	«-аго» → «-ого», or «-его» after ж ш ч щ ц when unstressed; «-яго» → «-его»	1877	1072	перваго → первого
+ending-yya	official	1918 reform	«-ыя» → «-ые»; «-ія» → «-ие» in adjectives (nouns: «-ия» by і → и)	1866	586	такія → такие
+ending-yya	official	1918 reform	«-ыя» → «-ые»; «-ія» → «-ие» in adjectives (nouns: «-ия» by і → и)	1867	581	такія → такие
+ending-yya	official	1918 reform	«-ыя» → «-ые»; «-ія» → «-ие» in adjectives (nouns: «-ия» by і → и)	1870	584	которыя → которые
+ending-yya	official	1918 reform	«-ыя» → «-ые»; «-ія» → «-ие» in adjectives (nouns: «-ия» by і → и)	1877	572	которыя → которые
+z-s	official	1956 §50	з → с in the prefixes без-, воз-, вз-, из-, низ-, раз-, роз-, чрез- before a voiceless consonant	1866	782	изступленіи → исступлении
+z-s	official	1956 §50	з → с in the prefixes без-, воз-, вз-, из-, низ-, раз-, роз-, чрез- before a voiceless consonant	1867	763	изступленіи → исступлении
+z-s	official	1956 §50	з → с in the prefixes без-, воз-, вз-, из-, низ-, раз-, роз-, чрез- before a voiceless consonant	1870	758	изступленіи → исступлении
+z-s	official	1956 §50	з → с in the prefixes без-, воз-, вз-, из-, низ-, раз-, роз-, чрез- before a voiceless consonant	1877	709	изступленіи → исступлении
+1956:чорт	official	1956 §4 Б 6 (чёрт)	«чорт» → «черт»	1866	83	чортъ → черт
+1956:чорт	official	1956 §4 Б 6 (чёрт)	«чорт» → «черт»	1867	82	чортъ → черт
+1956:чорт	official	1956 §4 Б 6 (чёрт)	«чорт» → «черт»	1870	82	чортъ → черт
+1956:чорт	official	1956 §4 Б 6 (чёрт)	«чорт» → «черт»	1877	82	чортъ → черт
+1956:чорн	official	1956 §4 Б 6 (чёрный)	«чорн» → «черн»	1866	0	
+1956:чорн	official	1956 §4 Б 6 (чёрный)	«чорн» → «черн»	1867	0	
+1956:чорн	official	1956 §4 Б 6 (чёрный)	«чорн» → «черн»	1870	0	
+1956:чорн	official	1956 §4 Б 6 (чёрный)	«чорн» → «черн»	1877	0	
+1956:шопот	official	1956 §4 Б 6 (шёпот)	«шопот» → «шепот»	1866	0	
+1956:шопот	official	1956 §4 Б 6 (шёпот)	«шопот» → «шепот»	1867	15	шопотомъ → шепотом
+1956:шопот	official	1956 §4 Б 6 (шёпот)	«шопот» → «шепот»	1870	13	шопотомъ → шепотом
+1956:шопот	official	1956 §4 Б 6 (шёпот)	«шопот» → «шепот»	1877	0	
+1956:жолт	official	1956 §4 Б 6 (жёлтый)	«жолт» → «желт»	1866	0	
+1956:жолт	official	1956 §4 Б 6 (жёлтый)	«жолт» → «желт»	1867	0	
+1956:жолт	official	1956 §4 Б 6 (жёлтый)	«жолт» → «желт»	1870	0	
+1956:жолт	official	1956 §4 Б 6 (жёлтый)	«жолт» → «желт»	1877	0	
+1956:жост	official	1956 §4 Б 6 (жёсткий)	«жост» → «жест»	1866	0	
+1956:жост	official	1956 §4 Б 6 (жёсткий)	«жост» → «жест»	1867	0	
+1956:жост	official	1956 §4 Б 6 (жёсткий)	«жост» → «жест»	1870	0	
+1956:жост	official	1956 §4 Б 6 (жёсткий)	«жост» → «жест»	1877	0	
+1956:шолк	official	1956 §4 Б 6 (шёлк)	«шолк» → «шелк»	1866	0	
+1956:шолк	official	1956 §4 Б 6 (шёлк)	«шолк» → «шелк»	1867	0	
+1956:шолк	official	1956 §4 Б 6 (шёлк)	«шолк» → «шелк»	1870	0	
+1956:шолк	official	1956 §4 Б 6 (шёлк)	«шолк» → «шелк»	1877	0	
+1956:шол	official	1956 §4 Б 6 (шёл)	«шол» → «шел»	1866	2	пошолъ → пошел
+1956:шол	official	1956 §4 Б 6 (шёл)	«шол» → «шел»	1867	2	пошолъ → пошел
+1956:шол	official	1956 §4 Б 6 (шёл)	«шол» → «шел»	1870	4	пошолъ → пошел
+1956:шол	official	1956 §4 Б 6 (шёл)	«шол» → «шел»	1877	1	пришолся → пришелся
+1956:извощ	official	1956 §54 (извозчик)	«извощ» → «извозч»	1866	13	извощика → извозчика
+1956:извощ	official	1956 §54 (извозчик)	«извощ» → «извозч»	1867	13	извощика → извозчика
+1956:извощ	official	1956 §54 (извозчик)	«извощ» → «извозч»	1870	13	извощика → извозчика
+1956:извощ	official	1956 §54 (извозчик)	«извощ» → «извозч»	1877	13	извощика → извозчика
+1956:мущин	official	1956 §54 (мужчина)	«мущин» → «мужчин»	1866	4	мущинѣ → мужчине
+1956:мущин	official	1956 §54 (мужчина)	«мущин» → «мужчин»	1867	4	мущинѣ → мужчине
+1956:мущин	official	1956 §54 (мужчина)	«мущин» → «мужчин»	1870	4	мущинѣ → мужчине
+1956:мущин	official	1956 §54 (мужчина)	«мущин» → «мужчин»	1877	4	мущинѣ → мужчине
+1956:подъяч	official	1956 §71 (подьячий)	«подъяч» → «подьяч»	1866	1	Подъяческой → Подьяческой
+1956:подъяч	official	1956 §71 (подьячий)	«подъяч» → «подьяч»	1867	1	Подъяческой → Подьяческой
+1956:подъяч	official	1956 §71 (подьячий)	«подъяч» → «подьяч»	1870	1	Подъяческой → Подьяческой
+1956:подъяч	official	1956 §71 (подьячий)	«подъяч» → «подьяч»	1877	1	Подъяческой → Подьяческой
+1956:ъи	official	1956 §7 (предыдущий)	«ъи» → «ы»	1866	0	
+1956:ъи	official	1956 §7 (предыдущий)	«ъи» → «ы»	1867	0	
+1956:ъи	official	1956 §7 (предыдущий)	«ъи» → «ы»	1870	1	предъидущую → предыдущую
+1956:ъи	official	1956 §7 (предыдущий)	«ъи» → «ы»	1877	2	безъизвѣстно → безызвестно
+speech	decision	sources/conversion/decisions.tsv	a character's speech form kept as printed; only its letter rules apply	1866	6	пришоль → пришоль
+speech	decision	sources/conversion/decisions.tsv	a character's speech form kept as printed; only its letter rules apply	1867	8	пришоль → пришоль
+speech	decision	sources/conversion/decisions.tsv	a character's speech form kept as printed; only its letter rules apply	1870	7	пришоль → пришоль
+speech	decision	sources/conversion/decisions.tsv	a character's speech form kept as printed; only its letter rules apply	1877	8	пришоль → пришоль

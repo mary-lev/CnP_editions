@@ -1,0 +1,1221 @@
+{
+ "name": "crime-and-punishment-variorum",
+ "title": "Crime and Punishment: A Documentary Corpus and Digital Variorum, 1866–2016",
+ "version": "1.0.0",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "contributors": [
+  {
+   "title": "Maria Levchenko",
+   "role": "author",
+   "organization": "University of Bologna",
+   "path": "https://orcid.org/0009-0008-2649-0729"
+  }
+ ],
+ "sources": [
+  {
+   "title": "https://www.google.it/books/edition/Преступление_и_наказа/hAwJWi7B5u4C?hl=en&gbpv=0",
+   "path": "https://www.google.it/books/edition/Преступление_и_наказа/hAwJWi7B5u4C?hl=en&gbpv=0"
+  }
+ ],
+ "resources": [
+  {
+   "name": "tokens-1866",
+   "path": "tokens/1866.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "One row per printed word, number or punctuation mark of one edition, in reading order; the join key of every other table. One file per open edition: tokens/1866.tsv, tokens/1867.tsv, tokens/1870.tsv, tokens/1877.tsv, tokens/1926.tsv.",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Permanent token id, e.g. 1877.I.z_page_120_l14.3 (edition, volume, line and position on the day it was assigned). Never reused; a moved token keeps it. Do not parse it for a location: use doc, zone and n."
+     },
+     {
+      "name": "doc",
+      "type": "string",
+      "description": "The TEI file (in tei/<edition>/) the token is in."
+     },
+     {
+      "name": "seq",
+      "type": "string",
+      "description": "Order of the token in the edition."
+     },
+     {
+      "name": "zone",
+      "type": "string",
+      "description": "The line (TEI zone id) the token stands on; a word broken across lines stands on the line where it begins."
+     },
+     {
+      "name": "n",
+      "type": "string",
+      "description": "Position of the token on its line."
+     },
+     {
+      "name": "parts",
+      "type": "string",
+      "description": "For a word broken across lines or pages: each fragment with its line, zone:fragment, separated by |. Empty otherwise."
+     },
+     {
+      "name": "text",
+      "type": "string",
+      "description": "The token as printed, character for character (pre-reform letters and stress marks kept)."
+     },
+     {
+      "name": "corr",
+      "type": "string",
+      "description": "The corrected reading where the TEI marks a misprint (<choice><sic>/<corr>); empty otherwise."
+     },
+     {
+      "name": "choice",
+      "type": "string",
+      "description": "Id of the <choice> a corrected token belongs to; empty otherwise."
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "word, num (number) or punct (punctuation)."
+     },
+     {
+      "name": "layer",
+      "type": "string",
+      "description": "Where the token stands: body text, heading, note, and other furniture; only body tokens are aligned."
+     },
+     {
+      "name": "part",
+      "type": "string",
+      "description": "Id of the part the token is in."
+     },
+     {
+      "name": "chapter",
+      "type": "string",
+      "description": "Id of the chapter the token is in."
+     },
+     {
+      "name": "p",
+      "type": "string",
+      "description": "Id of the paragraph the token is in; a paragraph boundary is where the id changes."
+     },
+     {
+      "name": "l",
+      "type": "string",
+      "description": "Id of the verse line the token is in, if any."
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Id of the footnote the token is in, if any."
+     },
+     {
+      "name": "note_anchor",
+      "type": "string",
+      "description": "The footnote whose mark stands after this token, if any."
+     },
+     {
+      "name": "italic",
+      "type": "string",
+      "description": "1 if printed in italics."
+     },
+     {
+      "name": "supplied",
+      "type": "string",
+      "description": "1 if supplied by the transcription (not printed)."
+     },
+     {
+      "name": "unclear",
+      "type": "string",
+      "description": "1 if the print is doubtful (damaged or faint type)."
+     },
+     {
+      "name": "modern",
+      "type": "string",
+      "description": "Lifetime editions only: the token in modern spelling under the fixed conversion (1918 reform, 1956 single-word rules; never ё)."
+     },
+     {
+      "name": "modern_rules",
+      "type": "string",
+      "description": "Lifetime editions only: the conversion rules that produced `modern`, space-separated (see conversion_rules.tsv)."
+     }
+    ],
+    "missingValues": []
+   }
+  },
+  {
+   "name": "tokens-1867",
+   "path": "tokens/1867.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "One row per printed word, number or punctuation mark of one edition, in reading order; the join key of every other table. One file per open edition: tokens/1866.tsv, tokens/1867.tsv, tokens/1870.tsv, tokens/1877.tsv, tokens/1926.tsv.",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Permanent token id, e.g. 1877.I.z_page_120_l14.3 (edition, volume, line and position on the day it was assigned). Never reused; a moved token keeps it. Do not parse it for a location: use doc, zone and n."
+     },
+     {
+      "name": "doc",
+      "type": "string",
+      "description": "The TEI file (in tei/<edition>/) the token is in."
+     },
+     {
+      "name": "seq",
+      "type": "string",
+      "description": "Order of the token in the edition."
+     },
+     {
+      "name": "zone",
+      "type": "string",
+      "description": "The line (TEI zone id) the token stands on; a word broken across lines stands on the line where it begins."
+     },
+     {
+      "name": "n",
+      "type": "string",
+      "description": "Position of the token on its line."
+     },
+     {
+      "name": "parts",
+      "type": "string",
+      "description": "For a word broken across lines or pages: each fragment with its line, zone:fragment, separated by |. Empty otherwise."
+     },
+     {
+      "name": "text",
+      "type": "string",
+      "description": "The token as printed, character for character (pre-reform letters and stress marks kept)."
+     },
+     {
+      "name": "corr",
+      "type": "string",
+      "description": "The corrected reading where the TEI marks a misprint (<choice><sic>/<corr>); empty otherwise."
+     },
+     {
+      "name": "choice",
+      "type": "string",
+      "description": "Id of the <choice> a corrected token belongs to; empty otherwise."
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "word, num (number) or punct (punctuation)."
+     },
+     {
+      "name": "layer",
+      "type": "string",
+      "description": "Where the token stands: body text, heading, note, and other furniture; only body tokens are aligned."
+     },
+     {
+      "name": "part",
+      "type": "string",
+      "description": "Id of the part the token is in."
+     },
+     {
+      "name": "chapter",
+      "type": "string",
+      "description": "Id of the chapter the token is in."
+     },
+     {
+      "name": "p",
+      "type": "string",
+      "description": "Id of the paragraph the token is in; a paragraph boundary is where the id changes."
+     },
+     {
+      "name": "l",
+      "type": "string",
+      "description": "Id of the verse line the token is in, if any."
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Id of the footnote the token is in, if any."
+     },
+     {
+      "name": "note_anchor",
+      "type": "string",
+      "description": "The footnote whose mark stands after this token, if any."
+     },
+     {
+      "name": "italic",
+      "type": "string",
+      "description": "1 if printed in italics."
+     },
+     {
+      "name": "supplied",
+      "type": "string",
+      "description": "1 if supplied by the transcription (not printed)."
+     },
+     {
+      "name": "unclear",
+      "type": "string",
+      "description": "1 if the print is doubtful (damaged or faint type)."
+     },
+     {
+      "name": "modern",
+      "type": "string",
+      "description": "Lifetime editions only: the token in modern spelling under the fixed conversion (1918 reform, 1956 single-word rules; never ё)."
+     },
+     {
+      "name": "modern_rules",
+      "type": "string",
+      "description": "Lifetime editions only: the conversion rules that produced `modern`, space-separated (see conversion_rules.tsv)."
+     }
+    ],
+    "missingValues": []
+   }
+  },
+  {
+   "name": "tokens-1870",
+   "path": "tokens/1870.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "One row per printed word, number or punctuation mark of one edition, in reading order; the join key of every other table. One file per open edition: tokens/1866.tsv, tokens/1867.tsv, tokens/1870.tsv, tokens/1877.tsv, tokens/1926.tsv.",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Permanent token id, e.g. 1877.I.z_page_120_l14.3 (edition, volume, line and position on the day it was assigned). Never reused; a moved token keeps it. Do not parse it for a location: use doc, zone and n."
+     },
+     {
+      "name": "doc",
+      "type": "string",
+      "description": "The TEI file (in tei/<edition>/) the token is in."
+     },
+     {
+      "name": "seq",
+      "type": "string",
+      "description": "Order of the token in the edition."
+     },
+     {
+      "name": "zone",
+      "type": "string",
+      "description": "The line (TEI zone id) the token stands on; a word broken across lines stands on the line where it begins."
+     },
+     {
+      "name": "n",
+      "type": "string",
+      "description": "Position of the token on its line."
+     },
+     {
+      "name": "parts",
+      "type": "string",
+      "description": "For a word broken across lines or pages: each fragment with its line, zone:fragment, separated by |. Empty otherwise."
+     },
+     {
+      "name": "text",
+      "type": "string",
+      "description": "The token as printed, character for character (pre-reform letters and stress marks kept)."
+     },
+     {
+      "name": "corr",
+      "type": "string",
+      "description": "The corrected reading where the TEI marks a misprint (<choice><sic>/<corr>); empty otherwise."
+     },
+     {
+      "name": "choice",
+      "type": "string",
+      "description": "Id of the <choice> a corrected token belongs to; empty otherwise."
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "word, num (number) or punct (punctuation)."
+     },
+     {
+      "name": "layer",
+      "type": "string",
+      "description": "Where the token stands: body text, heading, note, and other furniture; only body tokens are aligned."
+     },
+     {
+      "name": "part",
+      "type": "string",
+      "description": "Id of the part the token is in."
+     },
+     {
+      "name": "chapter",
+      "type": "string",
+      "description": "Id of the chapter the token is in."
+     },
+     {
+      "name": "p",
+      "type": "string",
+      "description": "Id of the paragraph the token is in; a paragraph boundary is where the id changes."
+     },
+     {
+      "name": "l",
+      "type": "string",
+      "description": "Id of the verse line the token is in, if any."
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Id of the footnote the token is in, if any."
+     },
+     {
+      "name": "note_anchor",
+      "type": "string",
+      "description": "The footnote whose mark stands after this token, if any."
+     },
+     {
+      "name": "italic",
+      "type": "string",
+      "description": "1 if printed in italics."
+     },
+     {
+      "name": "supplied",
+      "type": "string",
+      "description": "1 if supplied by the transcription (not printed)."
+     },
+     {
+      "name": "unclear",
+      "type": "string",
+      "description": "1 if the print is doubtful (damaged or faint type)."
+     },
+     {
+      "name": "modern",
+      "type": "string",
+      "description": "Lifetime editions only: the token in modern spelling under the fixed conversion (1918 reform, 1956 single-word rules; never ё)."
+     },
+     {
+      "name": "modern_rules",
+      "type": "string",
+      "description": "Lifetime editions only: the conversion rules that produced `modern`, space-separated (see conversion_rules.tsv)."
+     }
+    ],
+    "missingValues": []
+   }
+  },
+  {
+   "name": "tokens-1877",
+   "path": "tokens/1877.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "One row per printed word, number or punctuation mark of one edition, in reading order; the join key of every other table. One file per open edition: tokens/1866.tsv, tokens/1867.tsv, tokens/1870.tsv, tokens/1877.tsv, tokens/1926.tsv.",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Permanent token id, e.g. 1877.I.z_page_120_l14.3 (edition, volume, line and position on the day it was assigned). Never reused; a moved token keeps it. Do not parse it for a location: use doc, zone and n."
+     },
+     {
+      "name": "doc",
+      "type": "string",
+      "description": "The TEI file (in tei/<edition>/) the token is in."
+     },
+     {
+      "name": "seq",
+      "type": "string",
+      "description": "Order of the token in the edition."
+     },
+     {
+      "name": "zone",
+      "type": "string",
+      "description": "The line (TEI zone id) the token stands on; a word broken across lines stands on the line where it begins."
+     },
+     {
+      "name": "n",
+      "type": "string",
+      "description": "Position of the token on its line."
+     },
+     {
+      "name": "parts",
+      "type": "string",
+      "description": "For a word broken across lines or pages: each fragment with its line, zone:fragment, separated by |. Empty otherwise."
+     },
+     {
+      "name": "text",
+      "type": "string",
+      "description": "The token as printed, character for character (pre-reform letters and stress marks kept)."
+     },
+     {
+      "name": "corr",
+      "type": "string",
+      "description": "The corrected reading where the TEI marks a misprint (<choice><sic>/<corr>); empty otherwise."
+     },
+     {
+      "name": "choice",
+      "type": "string",
+      "description": "Id of the <choice> a corrected token belongs to; empty otherwise."
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "word, num (number) or punct (punctuation)."
+     },
+     {
+      "name": "layer",
+      "type": "string",
+      "description": "Where the token stands: body text, heading, note, and other furniture; only body tokens are aligned."
+     },
+     {
+      "name": "part",
+      "type": "string",
+      "description": "Id of the part the token is in."
+     },
+     {
+      "name": "chapter",
+      "type": "string",
+      "description": "Id of the chapter the token is in."
+     },
+     {
+      "name": "p",
+      "type": "string",
+      "description": "Id of the paragraph the token is in; a paragraph boundary is where the id changes."
+     },
+     {
+      "name": "l",
+      "type": "string",
+      "description": "Id of the verse line the token is in, if any."
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Id of the footnote the token is in, if any."
+     },
+     {
+      "name": "note_anchor",
+      "type": "string",
+      "description": "The footnote whose mark stands after this token, if any."
+     },
+     {
+      "name": "italic",
+      "type": "string",
+      "description": "1 if printed in italics."
+     },
+     {
+      "name": "supplied",
+      "type": "string",
+      "description": "1 if supplied by the transcription (not printed)."
+     },
+     {
+      "name": "unclear",
+      "type": "string",
+      "description": "1 if the print is doubtful (damaged or faint type)."
+     },
+     {
+      "name": "modern",
+      "type": "string",
+      "description": "Lifetime editions only: the token in modern spelling under the fixed conversion (1918 reform, 1956 single-word rules; never ё)."
+     },
+     {
+      "name": "modern_rules",
+      "type": "string",
+      "description": "Lifetime editions only: the conversion rules that produced `modern`, space-separated (see conversion_rules.tsv)."
+     }
+    ],
+    "missingValues": []
+   }
+  },
+  {
+   "name": "tokens-1926",
+   "path": "tokens/1926.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "One row per printed word, number or punctuation mark of one edition, in reading order; the join key of every other table. One file per open edition: tokens/1866.tsv, tokens/1867.tsv, tokens/1870.tsv, tokens/1877.tsv, tokens/1926.tsv.",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "id",
+      "type": "string",
+      "description": "Permanent token id, e.g. 1877.I.z_page_120_l14.3 (edition, volume, line and position on the day it was assigned). Never reused; a moved token keeps it. Do not parse it for a location: use doc, zone and n."
+     },
+     {
+      "name": "doc",
+      "type": "string",
+      "description": "The TEI file (in tei/<edition>/) the token is in."
+     },
+     {
+      "name": "seq",
+      "type": "string",
+      "description": "Order of the token in the edition."
+     },
+     {
+      "name": "zone",
+      "type": "string",
+      "description": "The line (TEI zone id) the token stands on; a word broken across lines stands on the line where it begins."
+     },
+     {
+      "name": "n",
+      "type": "string",
+      "description": "Position of the token on its line."
+     },
+     {
+      "name": "parts",
+      "type": "string",
+      "description": "For a word broken across lines or pages: each fragment with its line, zone:fragment, separated by |. Empty otherwise."
+     },
+     {
+      "name": "text",
+      "type": "string",
+      "description": "The token as printed, character for character (pre-reform letters and stress marks kept)."
+     },
+     {
+      "name": "corr",
+      "type": "string",
+      "description": "The corrected reading where the TEI marks a misprint (<choice><sic>/<corr>); empty otherwise."
+     },
+     {
+      "name": "choice",
+      "type": "string",
+      "description": "Id of the <choice> a corrected token belongs to; empty otherwise."
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "word, num (number) or punct (punctuation)."
+     },
+     {
+      "name": "layer",
+      "type": "string",
+      "description": "Where the token stands: body text, heading, note, and other furniture; only body tokens are aligned."
+     },
+     {
+      "name": "part",
+      "type": "string",
+      "description": "Id of the part the token is in."
+     },
+     {
+      "name": "chapter",
+      "type": "string",
+      "description": "Id of the chapter the token is in."
+     },
+     {
+      "name": "p",
+      "type": "string",
+      "description": "Id of the paragraph the token is in; a paragraph boundary is where the id changes."
+     },
+     {
+      "name": "l",
+      "type": "string",
+      "description": "Id of the verse line the token is in, if any."
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "Id of the footnote the token is in, if any."
+     },
+     {
+      "name": "note_anchor",
+      "type": "string",
+      "description": "The footnote whose mark stands after this token, if any."
+     },
+     {
+      "name": "italic",
+      "type": "string",
+      "description": "1 if printed in italics."
+     },
+     {
+      "name": "supplied",
+      "type": "string",
+      "description": "1 if supplied by the transcription (not printed)."
+     },
+     {
+      "name": "unclear",
+      "type": "string",
+      "description": "1 if the print is doubtful (damaged or faint type)."
+     },
+     {
+      "name": "modern",
+      "type": "string",
+      "description": "Lifetime editions only: the token in modern spelling under the fixed conversion (1918 reform, 1956 single-word rules; never ё)."
+     },
+     {
+      "name": "modern_rules",
+      "type": "string",
+      "description": "Lifetime editions only: the conversion rules that produced `modern`, space-separated (see conversion_rules.tsv)."
+     }
+    ],
+    "missingValues": []
+   }
+  },
+  {
+   "name": "token_changes",
+   "path": "token_changes.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "Every change of a token id between versions of the dataset, for the open editions.",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "edition",
+      "type": "string",
+      "description": "The edition."
+     },
+     {
+      "name": "release",
+      "type": "string",
+      "description": "The dataset version in which the change was made (0 = the first assignment of ids, before release 1.0)."
+     },
+     {
+      "name": "id",
+      "type": "string",
+      "description": "The token id concerned."
+     },
+     {
+      "name": "change",
+      "type": "string",
+      "description": "What happened: added, retired, moved, text changed, and the like."
+     },
+     {
+      "name": "old",
+      "type": "string",
+      "description": "The value before."
+     },
+     {
+      "name": "new",
+      "type": "string",
+      "description": "The value after."
+     },
+     {
+      "name": "successors",
+      "type": "string",
+      "description": "For a retired id: the id(s) that replace it."
+     },
+     {
+      "name": "reason",
+      "type": "string",
+      "description": "Why, where recorded."
+     }
+    ],
+    "missingValues": []
+   }
+  },
+  {
+   "name": "links",
+   "path": "links.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "The alignment of the ten pairs of open editions: one row per difference (replace, insert, delete) as token-id spans in both editions. Matching stretches are not listed: they are the gaps between the rows. Each pair is compared under its profile (profiles.json).",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "a",
+      "type": "string",
+      "description": "The earlier edition of the pair."
+     },
+     {
+      "name": "b",
+      "type": "string",
+      "description": "The later edition of the pair."
+     },
+     {
+      "name": "op",
+      "type": "string",
+      "description": "replace (span for span; no word-for-word correspondence inside is claimed), insert (only in b), delete (only in a)."
+     },
+     {
+      "name": "a_from",
+      "type": "string",
+      "description": "First token id of the span in a; empty for an insert."
+     },
+     {
+      "name": "a_to",
+      "type": "string",
+      "description": "Last token id of the span in a; empty for an insert."
+     },
+     {
+      "name": "a_after",
+      "type": "string",
+      "description": "For an insert: the token of a after which the b span stands."
+     },
+     {
+      "name": "a_before",
+      "type": "string",
+      "description": "For an insert: the token of a before which the b span stands."
+     },
+     {
+      "name": "b_from",
+      "type": "string",
+      "description": "First token id of the span in b; empty for a delete."
+     },
+     {
+      "name": "b_to",
+      "type": "string",
+      "description": "Last token id of the span in b; empty for a delete."
+     },
+     {
+      "name": "b_after",
+      "type": "string",
+      "description": "For a delete: the token of b after which the a span stood."
+     },
+     {
+      "name": "b_before",
+      "type": "string",
+      "description": "For a delete: the token of b before which the a span stood."
+     }
+    ],
+    "missingValues": []
+   }
+  },
+  {
+   "name": "variants",
+   "path": "variants.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "One row per place where any edition differs from 1877 under its comparison profile, with every edition's reading. Which editions agree is visible in the row; the table records agreement, never a source.",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "ref",
+      "type": "string",
+      "description": "The place's citation: its span in 1877 as two token ids joined by `..` (both ids alike for one token)."
+     },
+     {
+      "name": "from",
+      "type": "string",
+      "description": "First 1877 token of the place; empty for a point between two tokens."
+     },
+     {
+      "name": "to",
+      "type": "string",
+      "description": "Last 1877 token of the place; empty for a point."
+     },
+     {
+      "name": "after",
+      "type": "string",
+      "description": "For a point (a reading absent from 1877): the 1877 token before it."
+     },
+     {
+      "name": "before",
+      "type": "string",
+      "description": "For a point: the 1877 token after it."
+     },
+     {
+      "name": "partner",
+      "type": "string",
+      "description": "For a transposition: the ref of the place the words were moved to or from."
+     },
+     {
+      "name": "kind",
+      "type": "string",
+      "description": "words or punctuation: what differs at the place."
+     },
+     {
+      "name": "chapter",
+      "type": "string",
+      "description": "The 1877 chapter of the place."
+     },
+     {
+      "name": "1866",
+      "type": "string",
+      "description": "The reading of 1866 at the place, as printed, or `absent`."
+     },
+     {
+      "name": "1867",
+      "type": "string",
+      "description": "The reading of 1867 at the place, as printed, or `absent`."
+     },
+     {
+      "name": "1870",
+      "type": "string",
+      "description": "The reading of 1870 at the place, as printed, or `absent`."
+     },
+     {
+      "name": "1877",
+      "type": "string",
+      "description": "The reading of 1877 at the place, as printed (empty for a point)."
+     },
+     {
+      "name": "1926",
+      "type": "string",
+      "description": "The reading of 1926 at the place, as printed; `absent` where it prints nothing; `not compared` where it was not compared (SS1989 on punctuation; in release 1.0 also the scanned modern editions on punctuation places)."
+     },
+     {
+      "name": "1926 line",
+      "type": "string",
+      "description": "Where the reading stands in 1926: page and line (SS1989: paragraph, ¶N)."
+     },
+     {
+      "name": "1926 status",
+      "type": "string",
+      "description": "present, absent or not compared."
+     },
+     {
+      "name": "1926 read",
+      "type": "string",
+      "description": "How the reading was obtained: scan (read on that edition's scan), not read (taken from OCR without being looked at), typed text (SS1989, no scan)."
+     },
+     {
+      "name": "SS1957",
+      "type": "string",
+      "description": "The reading of SS1957 at the place, as printed; `absent` where it prints nothing; `not compared` where it was not compared (SS1989 on punctuation; in release 1.0 also the scanned modern editions on punctuation places)."
+     },
+     {
+      "name": "SS1957 line",
+      "type": "string",
+      "description": "Where the reading stands in SS1957: page and line (SS1989: paragraph, ¶N)."
+     },
+     {
+      "name": "SS1957 status",
+      "type": "string",
+      "description": "present, absent or not compared."
+     },
+     {
+      "name": "SS1957 read",
+      "type": "string",
+      "description": "How the reading was obtained: scan (read on that edition's scan), not read (taken from OCR without being looked at), typed text (SS1989, no scan)."
+     },
+     {
+      "name": "LP1970",
+      "type": "string",
+      "description": "The reading of LP1970 at the place, as printed; `absent` where it prints nothing; `not compared` where it was not compared (SS1989 on punctuation; in release 1.0 also the scanned modern editions on punctuation places)."
+     },
+     {
+      "name": "LP1970 line",
+      "type": "string",
+      "description": "Where the reading stands in LP1970: page and line (SS1989: paragraph, ¶N)."
+     },
+     {
+      "name": "LP1970 status",
+      "type": "string",
+      "description": "present, absent or not compared."
+     },
+     {
+      "name": "LP1970 read",
+      "type": "string",
+      "description": "How the reading was obtained: scan (read on that edition's scan), not read (taken from OCR without being looked at), typed text (SS1989, no scan)."
+     },
+     {
+      "name": "PSS1973",
+      "type": "string",
+      "description": "The reading of PSS1973 at the place, as printed; `absent` where it prints nothing; `not compared` where it was not compared (SS1989 on punctuation; in release 1.0 also the scanned modern editions on punctuation places)."
+     },
+     {
+      "name": "PSS1973 line",
+      "type": "string",
+      "description": "Where the reading stands in PSS1973: page and line (SS1989: paragraph, ¶N)."
+     },
+     {
+      "name": "PSS1973 status",
+      "type": "string",
+      "description": "present, absent or not compared."
+     },
+     {
+      "name": "PSS1973 read",
+      "type": "string",
+      "description": "How the reading was obtained: scan (read on that edition's scan), not read (taken from OCR without being looked at), typed text (SS1989, no scan)."
+     },
+     {
+      "name": "SS1989",
+      "type": "string",
+      "description": "The reading of SS1989 at the place, as printed; `absent` where it prints nothing; `not compared` where it was not compared (SS1989 on punctuation; in release 1.0 also the scanned modern editions on punctuation places)."
+     },
+     {
+      "name": "SS1989 line",
+      "type": "string",
+      "description": "Where the reading stands in SS1989: page and line (SS1989: paragraph, ¶N)."
+     },
+     {
+      "name": "SS1989 status",
+      "type": "string",
+      "description": "present, absent or not compared."
+     },
+     {
+      "name": "SS1989 read",
+      "type": "string",
+      "description": "How the reading was obtained: scan (read on that edition's scan), not read (taken from OCR without being looked at), typed text (SS1989, no scan)."
+     },
+     {
+      "name": "PSS2016",
+      "type": "string",
+      "description": "The reading of PSS2016 at the place, as printed; `absent` where it prints nothing; `not compared` where it was not compared (SS1989 on punctuation; in release 1.0 also the scanned modern editions on punctuation places)."
+     },
+     {
+      "name": "PSS2016 line",
+      "type": "string",
+      "description": "Where the reading stands in PSS2016: page and line (SS1989: paragraph, ¶N)."
+     },
+     {
+      "name": "PSS2016 status",
+      "type": "string",
+      "description": "present, absent or not compared."
+     },
+     {
+      "name": "PSS2016 read",
+      "type": "string",
+      "description": "How the reading was obtained: scan (read on that edition's scan), not read (taken from OCR without being looked at), typed text (SS1989, no scan)."
+     }
+    ],
+    "missingValues": [],
+    "primaryKey": [
+     "ref"
+    ]
+   }
+  },
+  {
+   "name": "classes",
+   "path": "classes.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "The type of each change per step (1866→1867, 1867→1870, 1867→1877, 1877→each later edition), in the variant typology (docs/typology.md).",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "ref",
+      "type": "string",
+      "description": "The place (variants.tsv ref)."
+     },
+     {
+      "name": "step",
+      "type": "string",
+      "description": "The two editions compared, e.g. 1866→1867."
+     },
+     {
+      "name": "operation",
+      "type": "string",
+      "description": "Facet A: addition, omission, substitution, transposition, complex."
+     },
+     {
+      "name": "level",
+      "type": "string",
+      "description": "Facet B: what kind of difference (for substitutions), e.g. lexical, form, function words, spelling, punctuation."
+     },
+     {
+      "name": "subtags",
+      "type": "string",
+      "description": "Finer tags of the level, space-separated."
+     },
+     {
+      "name": "origin",
+      "type": "string",
+      "description": "Facet C: how the transition came about as far as the evidence shows (revision, misprint, editorial normalisation with the editions that agree, …)."
+     },
+     {
+      "name": "cert",
+      "type": "string",
+      "description": "certain or uncertain."
+     },
+     {
+      "name": "typology",
+      "type": "string",
+      "description": "The typology version (1.0)."
+     }
+    ],
+    "missingValues": [],
+    "foreignKeys": [
+     {
+      "fields": [
+       "ref"
+      ],
+      "reference": {
+       "resource": "variants",
+       "fields": [
+        "ref"
+       ]
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "conversion_rules",
+   "path": "conversion_rules.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "The spelling and punctuation rules that relate the old and the modern spelling, one row per rule and edition, with their basis.",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "rule",
+      "type": "string",
+      "description": "The rule tag (as in tokens' modern_rules)."
+     },
+     {
+      "name": "basis",
+      "type": "string",
+      "description": "official (1918 reform or 1956 rules), documented (the edition's stated policy), decision (a per-form decision of this project) or inferred (from counts)."
+     },
+     {
+      "name": "reference",
+      "type": "string",
+      "description": "Where the rule is stated."
+     },
+     {
+      "name": "does",
+      "type": "string",
+      "description": "What the rule does."
+     },
+     {
+      "name": "edition",
+      "type": "string",
+      "description": "The edition."
+     },
+     {
+      "name": "tokens",
+      "type": "string",
+      "description": "How many tokens of that edition the rule applies to."
+     },
+     {
+      "name": "example",
+      "type": "string",
+      "description": "An example."
+     }
+    ],
+    "missingValues": []
+   }
+  },
+  {
+   "name": "images",
+   "path": "images.tsv",
+   "format": "tsv",
+   "mediatype": "text/tab-separated-values",
+   "encoding": "utf-8",
+   "description": "One row per page image a TEI points to: where it comes from, its checksum and the page it shows. The images are in the separate image record.",
+   "dialect": {
+    "delimiter": "\t",
+    "quoteChar": ""
+   },
+   "schema": {
+    "fields": [
+     {
+      "name": "edition",
+      "type": "string",
+      "description": "The edition."
+     },
+     {
+      "name": "doc",
+      "type": "string",
+      "description": "The TEI file the image belongs to."
+     },
+     {
+      "name": "url",
+      "type": "string",
+      "description": "The image as the TEI's <graphic url> names it."
+     },
+     {
+      "name": "file",
+      "type": "string",
+      "description": "The file in the image record."
+     },
+     {
+      "name": "sha256",
+      "type": "string",
+      "description": "SHA-256 of that file."
+     },
+     {
+      "name": "holder",
+      "type": "string",
+      "description": "The library that holds the copy scanned."
+     },
+     {
+      "name": "shelfmark",
+      "type": "string",
+      "description": "The copy's shelfmark (or a placeholder saying why it is not given yet)."
+     },
+     {
+      "name": "record_id",
+      "type": "string",
+      "description": "Catalogue or scan ids, type:value."
+     },
+     {
+      "name": "record_link",
+      "type": "string",
+      "description": "The public record of the copy or scan (or a placeholder)."
+     },
+     {
+      "name": "source_pdf",
+      "type": "string",
+      "description": "The PDF the image was taken from."
+     },
+     {
+      "name": "source_pdf_sha256",
+      "type": "string",
+      "description": "SHA-256 of that PDF."
+     },
+     {
+      "name": "pdf_page",
+      "type": "string",
+      "description": "The PDF page."
+     },
+     {
+      "name": "side",
+      "type": "string",
+      "description": "L or R for half of a two-page spread; whole otherwise."
+     },
+     {
+      "name": "download_date",
+      "type": "string",
+      "description": "When the PDF was downloaded or ordered."
+     },
+     {
+      "name": "width",
+      "type": "string",
+      "description": "Width in pixels."
+     },
+     {
+      "name": "height",
+      "type": "string",
+      "description": "Height in pixels."
+     },
+     {
+      "name": "printed_page",
+      "type": "string",
+      "description": "The printed page number as the TEI gives it; `not encoded` where the TEI gives none."
+     },
+     {
+      "name": "terms",
+      "type": "string",
+      "description": "The terms of the image."
+     }
+    ],
+    "missingValues": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "title": "Crime and Punishment: A Documentary Corpus and Digital Variorum, 1866–2016",
+ "version": "1.0.0",
+ "upload_type": "dataset",
+ "license": "cc-by-4.0",
+ "access_right": "open",
+ "creators": [
+  {
+   "name": "Levchenko, Maria",
+   "affiliation": "University of Bologna",
+   "orcid": "0009-0008-2649-0729"
+  }
+ ],
+ "description": "The complete text of the four lifetime editions of Dostoevsky's «Преступленіе и наказаніе» (1866, 1867, 1870, 1877) and of the 1926 edition, as printed and linked line by line to their page images, with permanent token ids, the alignment of every pair of these editions, and the differences of five academic editions (1957–2016) from the 1877 text.",
+ "keywords": [
+  "Dostoevsky",
+  "Crime and Punishment",
+  "TEI",
+  "textual variants",
+  "collation",
+  "digital variorum"
+ ],
+ "related_identifiers": [
+  {
+   "identifier": "https://www.google.it/books/edition/Преступление_и_наказа/hAwJWi7B5u4C?hl=en&gbpv=0",
+   "relation": "isDerivedFrom",
+   "scheme": "url"
+  }
+ ]
+}

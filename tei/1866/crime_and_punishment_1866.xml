@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0"
+           xmlns:xi="http://www.w3.org/2001/XInclude">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main" ref="http://www.wikidata.org/entity/Q165318">Преступленіе и наказаніе</title>
+        <title type="sub">Diplomatic edition of the first (journal) printing, Русскій Вѣстникъ, 1866</title>
+        <author ref="http://www.wikidata.org/entity/Q991">
+          <persName>Ѳ. М. Достоевскій</persName>
+        </author>
+      </titleStmt><editionStmt><edition n="1.0.0"><date when="2026-12-08"/></edition></editionStmt>
+      <publicationStmt><publisher>Maria Levchenko, University of Bologna</publisher><availability status="free"><licence target="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</licence><p>Part of the dataset Crime and Punishment: A Documentary Corpus and Digital Variorum, 1866–2016.</p></availability></publicationStmt>
+      <sourceDesc>
+        <p>The novel was serialized across five volumes (тома) of the journal
+           <title>Русскій Вѣстникъ</title> in 1866; each volume is encoded as a
+           separate witness (a physical bearer with its own pagination) and assembled
+           here, in reading order, as a corpus. The journal divided the text into
+           three parts plus an epilogue, with chapter numbers running continuously
+           within each part — a division that differs from the later six-part book
+           edition.</p>
+        <listBibl>
+          <bibl><num>том 61</num> (январь–февраль): ЧАСТЬ ПЕРВАЯ, гл. I–XIII.
+            <biblScope unit="page">35–120, 470–574</biblScope>
+            <idno type="RSL">rsl01012855884</idno>
+            <ref target="http://dlib.rsl.ru/rsl01012000000/rsl01012855000/rsl01012855884/rsl01012855884.pdf">PDF (РГБ)</ref></bibl>
+          <bibl><num>том 62</num> (мартъ–апрѣль): ЧАСТЬ ВТОРАЯ, гл. I–VI.
+            <biblScope unit="page">606–689</biblScope>
+            <idno type="RSL">rsl01012855888</idno>
+            <ref target="http://dlib.rsl.ru/rsl01012000000/rsl01012855000/rsl01012855888/rsl01012855888.pdf">PDF (РГБ)</ref></bibl>
+          <bibl><num>том 63</num> (май–іюнь): ЧАСТЬ ВТОРАЯ, гл. VII–IX.
+            <biblScope unit="page">742–793</biblScope>
+            <idno type="RSL">rsl01012855894</idno>
+            <ref target="http://dlib.rsl.ru/rsl01012000000/rsl01012855000/rsl01012855894/rsl01012855894.pdf">PDF (РГБ)</ref></bibl>
+          <bibl><num>том 64</num> (іюль–августъ): ЧАСТЬ ВТОРАЯ, гл. X–XV.
+            <biblScope unit="page">263–341, 690–723</biblScope>
+            <idno type="RSL">rsl01012855899</idno>
+            <ref target="http://dlib.rsl.ru/rsl01012000000/rsl01012855000/rsl01012855899/rsl01012855899.pdf">PDF (РГБ)</ref></bibl>
+          <bibl><num>том 65</num> (сентябрь–октябрь): no installment of the novel.
+            <idno type="RSL">rsl01012855906</idno>
+            <ref target="http://dlib.rsl.ru/rsl01012000000/rsl01012855000/rsl01012855906/rsl01012855906.pdf">PDF (РГБ)</ref></bibl>
+          <bibl><num>том 66</num> (ноябрь–декабрь): ЧАСТЬ ТРЕТЬЯ, гл. I–VIII, и ЭПИЛОГЪ, гл. I–II.
+            <biblScope unit="page">79–155, 450–488</biblScope>
+            <idno type="RSL">rsl01012855911</idno>
+            <ref target="http://dlib.rsl.ru/rsl01012000000/rsl01012855000/rsl01012855911/rsl01012855911.pdf">PDF (РГБ)</ref></bibl>
+        </listBibl>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <projectDesc>
+        <p>TEI diplomatic edition of the 1866 Русскій Вѣстникъ serialization of
+           Crime and Punishment, assembled from facsimile scans.</p>
+      </projectDesc>
+      <editorialDecl>
+        <p>Diplomatic transcription. Pre-reform orthography (ѣ, ъ, і, ѳ) is preserved
+           verbatim and not modernized.</p>
+        <p>Each witness keeps its own pagination. In every witness pb/@n is the printed
+           journal folio, while the source scan/image id is retained in pb/@facs and in
+           the corresponding facsimile surface.</p>
+        <p>Pages belonging to neighbouring articles in the same journal volume (boundary
+           leaves) have been excluded from the witnesses.</p>
+        <p>Hyphenation at line and page breaks: a word divided across a line or page carries
+           break="no" and the printed line-end hyphen is kept in the transcription. By default
+           such a hyphen is a soft (line-wrap) hyphen and is removed when the text is rendered
+           as running prose; a lexical hyphen that merely falls at a line end — a genuine
+           compound such as «какъ-то», «что-нибудь», «кое-что» — additionally carries
+           rend="hard" and is preserved in running prose.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="ru">Russian</language>
+      </langUsage>
+    </profileDesc>
+    <revisionDesc>
+      <change when="2026-06-16">Corpus wrapper assembling the five restructured witnesses in reading order.</change>
+    </revisionDesc>
+  </teiHeader>
+
+  <!-- Witnesses in reading order -->
+  <xi:include href="doc_2b5ec4ad9b03.xml"/>
+  <xi:include href="doc_4e2529ad88a1.xml"/>
+  <xi:include href="doc_df7051ce60b4.xml"/>
+  <xi:include href="doc_3b275a63eed9.xml"/>
+  <xi:include href="doc_2daddd4b38cf.xml"/>
+</teiCorpus>

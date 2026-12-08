@@ -1,0 +1,11 @@
+edition	release	id	change	old	new	successors	reason
+1877	0	1877.I.z_page_246_l31.4a	added		чәртей		
+1877	0	1877.I.z_page_246_l31.5	retired	ч		1877.I.z_page_246_l31.4a	
+1877	0	1877.I.z_page_246_l31.6	retired	ә		1877.I.z_page_246_l31.4a	
+1877	0	1877.I.z_page_246_l31.7	retired	ртей		1877.I.z_page_246_l31.4a	
+1877	0	1877.I.z_page_246_l31.8	moved	z_page_246_l31.8	z_page_246_l31.6		
+1877	0	1877.I.z_page_246_l31.9	moved	z_page_246_l31.9	z_page_246_l31.7		
+1877	0	1877.I.z_page_246_l31.10	moved	z_page_246_l31.10	z_page_246_l31.8		
+1877	0	1877.I.z_page_246_l31.11	moved	z_page_246_l31.11	z_page_246_l31.9		
+1877	0	1877.I.z_page_246_l31.12	moved	z_page_246_l31.12	z_page_246_l31.10		
+1877	0	1877.I.z_page_246_l31.13	moved	z_page_246_l31.13	z_page_246_l31.11		

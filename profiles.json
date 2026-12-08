@@ -1,0 +1,647 @@
+{
+ "profiles": {
+  "common": {
+   "aligned": "layer body only; head, notes, fw, bylines and running quotes are not body tokens",
+   "alignment key": "words morph_norm(text), punctuation canon_punct(text), numbers text (pipeline/normalize.py); difflib SequenceMatcher(autojunk=False) per chapter, 1866 per journal chapter",
+   "record": "one per difference: replace (span for span, no inner correspondence), insert, delete; touching differences are one record; an equal stretch of at most 3 tokens next to a difference with a side of at least 20 tokens is part of it (a long cut or rewriting is one record, not split at chance matches of «и», «ему»); equal stretches are not stored",
+   "tokens": "sources/tokens/<siglum>.tsv as frozen (pipeline/tei_tokens.py walker: a quotation mark inside a word broken across lines is moved after the word; digits are one num token)"
+  },
+  "profiles": {
+   "lifetime-surface": {
+    "compared": "text (the printed side, never corr)",
+    "differences": "words, spelling, capitals, punctuation",
+    "pairs": "two lifetime editions (1866, 1867, 1870, 1877)",
+    "same if": "text equal after grave U+0300 -> acute U+0301"
+   },
+   "modern-modern": {
+    "compared": "text against text",
+    "differences": "words, capitals, punctuation, spelling",
+    "pairs": "two of 1926 and the modern editions",
+    "same if": "equal after removing stress marks U+0300, U+0301 and folding ё -> е, Ё -> Е"
+   },
+   "old-modern": {
+    "compared": "the lifetime token's modern form against the later token's text",
+    "differences": "words, capitals, punctuation, and the editions' own spelling habits; which are house style is decided later (conversion_rules.tsv)",
+    "pairs": "a lifetime edition with 1926 or a modern edition",
+    "same if": "equal after removing stress marks U+0300, U+0301 and folding ё -> е, Ё -> Е"
+   }
+  }
+ },
+ "runs": {
+  "pairs": {
+   "code_uncommitted": false,
+   "commit": "4e487964139b824f42867b9dfc951aa3b54ea514",
+   "date": "2026-12-08",
+   "inputs": {
+    "pipeline/concordance.py": "e262711565af2d4cf7a5832a773a876a14f1faf5d5f25a7d3997373a4bacccd9",
+    "pipeline/conversion.py": "7fb39727f132428df979a3f984d87f31ceb1c2b6f13a6d89ca8686f5410c6d04",
+    "pipeline/normalize.py": "ef3f53222d74fc070a1f2467a5e747ac2eb75a013c2ef13af48da94b02717392",
+    "pipeline/pairs.py": "7dd6e89ef6075febb8db513fcd74cefbf236db5e86cb7701e0bc9b2e368773ae",
+    "pipeline/tokenize.py": "556505d116d7fa90e01befac702cbe384b076ebc387d42336792cba9d386ed7e",
+    "scripts/align_pairs.py": "f4fcc5a109db5fcf504e032a8d8127299ae70786c852f818c0b9968de9dcd2f9",
+    "sources/tokens/1866.tsv": "d5fac53e70fcfcbac7073ac514722d6c8057ec556eec539c0aeb68762a4fed28",
+    "sources/tokens/1867.tsv": "c18737818fead5a87a434dc668fff0f03a671ab252bb492cb7f8832231edbc63",
+    "sources/tokens/1870.tsv": "04c7364e927f53333876c9df678df1cbf1e971024604015b2d11e30885f4a66a",
+    "sources/tokens/1877.tsv": "1cb53dc1b820dca6ca336281ce61f5d92887a216346f22f90bdcdaa93cf78365",
+    "sources/tokens/1926.tsv": "9c507cb103920991ad34e310ad9a65cdcc369fb79d0615130f5abb66b8af4125",
+    "sources/tokens/LP1970.tsv": "c0f3b694ff3d34e3f94f6a8ed1b94f9208f603382bdf43df2e8e17e6b99b68e7",
+    "sources/tokens/PSS1973.tsv": "a7997922eaad2c9d8f8585d7263b635cbc982aee9909e3b36992655e575d7b90",
+    "sources/tokens/PSS2016.tsv": "49e63755d6cc44c8453a17391ed02c88350452da2e8d666a7504f60bbc67813a",
+    "sources/tokens/SS1957.tsv": "ba43bd061deb061bbd6985773df3a6d6217a742add8a4fd3b2574cf3fa169c58",
+    "sources/tokens/SS1989.tsv": "389112a165c456d7eb5bc8d60cc9ea4df9b662ae300935622a7e897895fd7d0b"
+   },
+   "pairs": {
+    "1866~1867": {
+     "profile": "lifetime-surface",
+     "records": {
+      "delete": 546,
+      "insert": 291,
+      "replace": 3029
+     },
+     "tokens": [
+      221271,
+      218043
+     ]
+    },
+    "1866~1870": {
+     "profile": "lifetime-surface",
+     "records": {
+      "delete": 958,
+      "insert": 515,
+      "replace": 5355
+     },
+     "tokens": [
+      221271,
+      217912
+     ]
+    },
+    "1866~1877": {
+     "profile": "lifetime-surface",
+     "records": {
+      "delete": 983,
+      "insert": 501,
+      "replace": 4910
+     },
+     "tokens": [
+      221271,
+      217818
+     ]
+    },
+    "1866~1926": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 823,
+      "insert": 3437,
+      "replace": 4995
+     },
+     "tokens": [
+      221271,
+      222022
+     ]
+    },
+    "1866~LP1970": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1062,
+      "insert": 2776,
+      "replace": 7074
+     },
+     "tokens": [
+      221271,
+      220824
+     ]
+    },
+    "1866~PSS1973": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1702,
+      "insert": 3943,
+      "replace": 7126
+     },
+     "tokens": [
+      221271,
+      221500
+     ]
+    },
+    "1866~PSS2016": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1524,
+      "insert": 3914,
+      "replace": 6909
+     },
+     "tokens": [
+      221271,
+      221674
+     ]
+    },
+    "1866~SS1957": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1881,
+      "insert": 4000,
+      "replace": 7128
+     },
+     "tokens": [
+      221271,
+      221335
+     ]
+    },
+    "1866~SS1989": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1752,
+      "insert": 3989,
+      "replace": 7183
+     },
+     "tokens": [
+      221271,
+      221630
+     ]
+    },
+    "1867~1870": {
+     "profile": "lifetime-surface",
+     "records": {
+      "delete": 536,
+      "insert": 320,
+      "replace": 3928
+     },
+     "tokens": [
+      218043,
+      217912
+     ]
+    },
+    "1867~1877": {
+     "profile": "lifetime-surface",
+     "records": {
+      "delete": 550,
+      "insert": 303,
+      "replace": 2474
+     },
+     "tokens": [
+      218043,
+      217818
+     ]
+    },
+    "1867~1926": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 626,
+      "insert": 3424,
+      "replace": 6493
+     },
+     "tokens": [
+      218043,
+      222022
+     ]
+    },
+    "1867~LP1970": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 891,
+      "insert": 2858,
+      "replace": 6229
+     },
+     "tokens": [
+      218043,
+      220824
+     ]
+    },
+    "1867~PSS1973": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1548,
+      "insert": 4047,
+      "replace": 6326
+     },
+     "tokens": [
+      218043,
+      221500
+     ]
+    },
+    "1867~PSS2016": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1367,
+      "insert": 4021,
+      "replace": 6082
+     },
+     "tokens": [
+      218043,
+      221674
+     ]
+    },
+    "1867~SS1957": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1726,
+      "insert": 4097,
+      "replace": 6244
+     },
+     "tokens": [
+      218043,
+      221335
+     ]
+    },
+    "1867~SS1989": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1592,
+      "insert": 4088,
+      "replace": 6376
+     },
+     "tokens": [
+      218043,
+      221630
+     ]
+    },
+    "1870~1877": {
+     "profile": "lifetime-surface",
+     "records": {
+      "delete": 763,
+      "insert": 745,
+      "replace": 5399
+     },
+     "tokens": [
+      217912,
+      217818
+     ]
+    },
+    "1870~1926": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 723,
+      "insert": 3836,
+      "replace": 4817
+     },
+     "tokens": [
+      217912,
+      222022
+     ]
+    },
+    "1870~LP1970": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 986,
+      "insert": 3250,
+      "replace": 4483
+     },
+     "tokens": [
+      217912,
+      220824
+     ]
+    },
+    "1870~PSS1973": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1640,
+      "insert": 4463,
+      "replace": 4590
+     },
+     "tokens": [
+      217912,
+      221500
+     ]
+    },
+    "1870~PSS2016": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1456,
+      "insert": 4433,
+      "replace": 4337
+     },
+     "tokens": [
+      217912,
+      221674
+     ]
+    },
+    "1870~SS1957": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1812,
+      "insert": 4501,
+      "replace": 4497
+     },
+     "tokens": [
+      217912,
+      221335
+     ]
+    },
+    "1870~SS1989": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1661,
+      "insert": 4482,
+      "replace": 4649
+     },
+     "tokens": [
+      217912,
+      221630
+     ]
+    },
+    "1877~1926": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 516,
+      "insert": 3560,
+      "replace": 6727
+     },
+     "tokens": [
+      217818,
+      222022
+     ]
+    },
+    "1877~LP1970": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 695,
+      "insert": 2911,
+      "replace": 5444
+     },
+     "tokens": [
+      217818,
+      220824
+     ]
+    },
+    "1877~PSS1973": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1366,
+      "insert": 4141,
+      "replace": 5536
+     },
+     "tokens": [
+      217818,
+      221500
+     ]
+    },
+    "1877~PSS2016": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1194,
+      "insert": 4124,
+      "replace": 5296
+     },
+     "tokens": [
+      217818,
+      221674
+     ]
+    },
+    "1877~SS1957": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1541,
+      "insert": 4192,
+      "replace": 5401
+     },
+     "tokens": [
+      217818,
+      221335
+     ]
+    },
+    "1877~SS1989": {
+     "profile": "old-modern",
+     "records": {
+      "delete": 1378,
+      "insert": 4145,
+      "replace": 5590
+     },
+     "tokens": [
+      217818,
+      221630
+     ]
+    },
+    "1926~LP1970": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 1670,
+      "insert": 661,
+      "replace": 3246
+     },
+     "tokens": [
+      222022,
+      220824
+     ]
+    },
+    "1926~PSS1973": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 1575,
+      "insert": 1315,
+      "replace": 3276
+     },
+     "tokens": [
+      222022,
+      221500
+     ]
+    },
+    "1926~PSS2016": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 1379,
+      "insert": 1282,
+      "replace": 3392
+     },
+     "tokens": [
+      222022,
+      221674
+     ]
+    },
+    "1926~SS1957": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 1672,
+      "insert": 1241,
+      "replace": 3323
+     },
+     "tokens": [
+      222022,
+      221335
+     ]
+    },
+    "1926~SS1989": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 1627,
+      "insert": 1360,
+      "replace": 3343
+     },
+     "tokens": [
+      222022,
+      221630
+     ]
+    },
+    "LP1970~PSS1973": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 852,
+      "insert": 1632,
+      "replace": 446
+     },
+     "tokens": [
+      220824,
+      221500
+     ]
+    },
+    "LP1970~PSS2016": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 654,
+      "insert": 1603,
+      "replace": 658
+     },
+     "tokens": [
+      220824,
+      221674
+     ]
+    },
+    "LP1970~SS1989": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 902,
+      "insert": 1674,
+      "replace": 517
+     },
+     "tokens": [
+      220824,
+      221630
+     ]
+    },
+    "PSS1973~PSS2016": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 72,
+      "insert": 225,
+      "replace": 371
+     },
+     "tokens": [
+      221500,
+      221674
+     ]
+    },
+    "PSS1973~SS1989": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 68,
+      "insert": 62,
+      "replace": 88
+     },
+     "tokens": [
+      221500,
+      221630
+     ]
+    },
+    "SS1957~LP1970": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 1612,
+      "insert": 1025,
+      "replace": 478
+     },
+     "tokens": [
+      221335,
+      220824
+     ]
+    },
+    "SS1957~PSS1973": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 668,
+      "insert": 820,
+      "replace": 541
+     },
+     "tokens": [
+      221335,
+      221500
+     ]
+    },
+    "SS1957~PSS2016": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 592,
+      "insert": 898,
+      "replace": 743
+     },
+     "tokens": [
+      221335,
+      221674
+     ]
+    },
+    "SS1957~SS1989": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 727,
+      "insert": 873,
+      "replace": 607
+     },
+     "tokens": [
+      221335,
+      221630
+     ]
+    },
+    "SS1989~PSS2016": {
+     "profile": "modern-modern",
+     "records": {
+      "delete": 131,
+      "insert": 288,
+      "replace": 444
+     },
+     "tokens": [
+      221630,
+      221674
+     ]
+    }
+   }
+  },
+  "variants": {
+   "classes": 43948,
+   "code_uncommitted": false,
+   "commit": "4e487964139b824f42867b9dfc951aa3b54ea514",
+   "date": "2026-12-08",
+   "editions": [
+    "1866",
+    "1867",
+    "1870",
+    "1877",
+    "1926",
+    "SS1957",
+    "LP1970",
+    "PSS1973",
+    "SS1989",
+    "PSS2016"
+   ],
+   "inputs": {
+    "pipeline/classes.py": "aa9906282aa6c59ac7376c6957ee9057f8993e673b06f69d9a20462aef5fdbd2",
+    "pipeline/conversion.py": "7fb39727f132428df979a3f984d87f31ceb1c2b6f13a6d89ca8686f5410c6d04",
+    "pipeline/normalize.py": "ef3f53222d74fc070a1f2467a5e747ac2eb75a013c2ef13af48da94b02717392",
+    "pipeline/pairs.py": "7dd6e89ef6075febb8db513fcd74cefbf236db5e86cb7701e0bc9b2e368773ae",
+    "pipeline/variants.py": "5605fb2064b689532b7713cac40fbb9a68fac06319844aa70446164da2b1393c",
+    "reports/pairs/1866~1877.tsv": "1f869a7fc12a00f1c482a9d47050f9feaa723a5afc7a7dc9da38aff3d33d8bd9",
+    "reports/pairs/1867~1877.tsv": "d4468ce91b96b24fd82f0f7161a3b5cf35a287712610b15fe832857ce43397c6",
+    "reports/pairs/1870~1877.tsv": "f2b390586893358d63b91960e3a3c9f49899d3928af4285c44c626dd99f05805",
+    "reports/pairs/1877~1926.tsv": "7925d42b75a78d826310702dce54eaf0542b6f771e5693dfc6f030e3d2742020",
+    "reports/pairs/1877~LP1970.tsv": "60ab33703b359abf12e4e5f94ccebf415765a4c019bb7e5ba0d1b302835572aa",
+    "reports/pairs/1877~PSS1973.tsv": "8fd7b35e10a15ed186d0816296d38e2908ece96744a0474b37eecc8630fcdd6a",
+    "reports/pairs/1877~PSS2016.tsv": "b815ea0bc98870e53a9d0994ca26b0b486aeae7ba31ac39fd8957dfba8da114d",
+    "reports/pairs/1877~SS1957.tsv": "d72ce570c4b725c0959b16b205b224345321238bfbde3e75e2e977367c745fd5",
+    "reports/pairs/1877~SS1989.tsv": "cd89784e67e021958cd1ada92d2a8931e9ccae5be18dd899f84f708e39eafeba",
+    "scripts/build_variants.py": "1e02dd5da581d1402d91c7e6375d29edfa60bf30808e91d64e55a6c21b683d13",
+    "scripts/classify_4ed.py": "0123372e0a74e482a40a96f866cfb44f223f2378a074758a0d396595b0960867",
+    "sources/tokens/1866.tsv": "d5fac53e70fcfcbac7073ac514722d6c8057ec556eec539c0aeb68762a4fed28",
+    "sources/tokens/1867.tsv": "c18737818fead5a87a434dc668fff0f03a671ab252bb492cb7f8832231edbc63",
+    "sources/tokens/1870.tsv": "04c7364e927f53333876c9df678df1cbf1e971024604015b2d11e30885f4a66a",
+    "sources/tokens/1877.tsv": "1cb53dc1b820dca6ca336281ce61f5d92887a216346f22f90bdcdaa93cf78365",
+    "sources/tokens/1926.tsv": "9c507cb103920991ad34e310ad9a65cdcc369fb79d0615130f5abb66b8af4125",
+    "sources/tokens/LP1970.tsv": "c0f3b694ff3d34e3f94f6a8ed1b94f9208f603382bdf43df2e8e17e6b99b68e7",
+    "sources/tokens/PSS1973.tsv": "a7997922eaad2c9d8f8585d7263b635cbc982aee9909e3b36992655e575d7b90",
+    "sources/tokens/PSS2016.tsv": "49e63755d6cc44c8453a17391ed02c88350452da2e8d666a7504f60bbc67813a",
+    "sources/tokens/SS1957.tsv": "ba43bd061deb061bbd6985773df3a6d6217a742add8a4fd3b2574cf3fa169c58",
+    "sources/tokens/SS1989.tsv": "389112a165c456d7eb5bc8d60cc9ea4df9b662ae300935622a7e897895fd7d0b"
+   },
+   "places": {
+    "punctuation": 11232,
+    "words": 5209
+   }
+  }
+ }
+}
